@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local agent state
+.write-lock
+*.local.md
+
+# Secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+
+# Media stock (skills are text-only)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.webp
